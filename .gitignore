@@ -1,0 +1,40 @@
+# ===============================
+# Maven / Build
+# ===============================
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.ear
+
+# ===============================
+# IDEs
+# ===============================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+.apt_generated/
+.factorypath
+.cursor/
+
+# ===============================
+# Sistema
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Logs y temporales
+# ===============================
+*.log
+*.tmp
+*.bak
